@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234978-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4978)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Source**: I. Kaygorodov, C. Martín González, and A. Viruel, *Evolution algebras: a survey of results and a list of open problems*, `arXiv:2610.22248` (October 2026).
