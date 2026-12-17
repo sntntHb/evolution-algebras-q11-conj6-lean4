@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-20857 (Part 3): Resolution of Question 11 (Dependence on $n$) and Conjecture 6 in Dimension 3"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/evolution-algebras-q11-conj6-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
