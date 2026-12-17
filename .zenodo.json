@@ -1,0 +1,23 @@
+{
+  "title": "FORM-20857 (Part 3): Resolution of Question 11 (Dependence on $n$) and Conjecture 6 in Dimension 3",
+  "description": "Source: I. Kaygorodov, C. Martín González, and A. Viruel, Evolution algebras: a survey of results and a list of open problems, arXiv:2610.22248 (October 2026).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
